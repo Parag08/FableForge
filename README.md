@@ -40,7 +40,7 @@ frontend/
 
 ## Running locally
 
-Prerequisites: Go 1.22+, Node.js 18+.
+Prerequisites: Go 1.26.11+, Node.js 18+.
 
 ### Backend
 
