@@ -1,4 +1,3 @@
-import React from "react";
 import { LandingPage } from "./pages/Landing";
 import Home from "./pages/Home";
 import { HashRouter, Route, Routes } from "react-router-dom";
