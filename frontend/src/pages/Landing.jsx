@@ -7,7 +7,7 @@ export function LandingPage() {
   return (
     <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', height: '100vh' }}>
       <GoogleLogin
-        onSuccess={credentialResponse => {
+        onSuccess={() => {
           navigate('/home');
         }}
         onError={() => {

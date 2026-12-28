@@ -1,5 +1,3 @@
-import React from "react";
-
 // PLACEHOLDER: static mock of the planned pipeline. Nothing here is wired to
 // the backend yet; see the roadmap in the repository README.
 const pipelineSteps = [
